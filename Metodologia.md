@@ -38,4 +38,5 @@ Busca Binária      |   Binary Search
 
 # PERGUNTAS DE QUALIDADE
 Q1: O problema foi bem definido?
-Q2: O artigo apresenta resultados claros?
+Q2: A metodologia foi bem definida?
+Q3: O artigo apresenta resultados claros?
