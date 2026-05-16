@@ -1,0 +1,1 @@
+A área de Busca e Estrutura de Dados é fundamental para a Ciência da Computação, pois influencia diretamente o desempenho de sistemas, bancos de dados, inteligência artificial, mecanismos de pesquisa e aplicações web.
